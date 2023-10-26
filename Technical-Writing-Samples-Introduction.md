@@ -1,6 +1,6 @@
-# Welcome to the Technical Document Writing Samples for Jeff Pettineo
+# Technical Document Writing Samples for Jeff Pettineo
 
-## Sample 1 - Technical Documents Standards Guide
+## Introduction
 
 ### Sample 2 - Sample FAQ
 
