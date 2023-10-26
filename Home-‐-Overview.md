@@ -1,5 +1,4 @@
 Welcome to the Writing_Samples wiki for Jeff Pettineo 
 
-## All writing samples are available in Word or PDF format. 
-
-## Please send an email to [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) to request additional documentation. 
+# Introduction 
+These pages serve as a sample of various technical document excerpts that I have written over the course of the last 10 years. All writing samples are also available in Word or PDF format. Please send an email to [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) to request additional documentation. 
