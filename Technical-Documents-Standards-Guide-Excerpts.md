@@ -39,7 +39,7 @@ Use large, high-resolution images. The reader should not need to zoom in to see 
 ### Image Labeling
 All images should be labeled as captions under an image: flush left, in italics, and with no additional spacing in the following format: 
 
-Figure <Section>.<Figure Number>: <Figure Caption>.
+*Figure Section.Figure Number: Figure Caption*
 
 For example, *Figure 1.1.1: Accounts Receivable - Delinquent Account*  would be the first figure in section 1.1.
 
