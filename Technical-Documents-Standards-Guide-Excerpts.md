@@ -35,7 +35,8 @@ Use large, high-resolution images. The reader should not need to zoom in to see 
 ### Image Labeling
 All images should be labeled as captions under an image: flush left, in italics, and with no additional spacing in the following format: **Figure Section.Figure Number: Figure Caption**
 
-For example, *Figure 1.1.1: Accounts Receivable - Delinquent Account Process Flow Diagram* would be the first figure in section 1.1, identifying a Process Flow Diagram for a Delinquent Account Process for the Accounts Receivable Team. 
+Example:
+*Figure 1.1.1: Accounts Receivable - Delinquent Account Process Flow Diagram* would be the first figure in section 1.1, identifying a Process Flow Diagram for a Delinquent Account Process for the Accounts Receivable Team. 
 
 
 
