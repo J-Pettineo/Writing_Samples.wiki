@@ -1,8 +1,8 @@
-# Table of Contents 
+# Contents
 1. [Technical Documents Standards Guide Excerpt](#Linked-Documents)
 2. [Subtitle2](#Link)
 
-# Design Elements (Excerpt)
+# Document Design Elements (Excerpt)
 ## Lead-In Paragraphs and Statements
 Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction for the section. A section should not simply begin with a bullet-pointed list, divorced from context.
  
