@@ -19,3 +19,24 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Creating a list
 * Creating a table
 * Using a visual element such as an infographic or diagram. 
+
+## Incorporating Visual Elements 
+
+### Common Visual Elements 
+
+Visual elements help to clarify and enhance content. Common visual elements include:
+* Charts
+* Code Samples
+* Concept Maps
+* Diagrams  
+* Graphs
+* Process Flow Diagrams
+* Screenshots
+ 
+### Image Format
+Use large, high-resolution images. The reader should not need to zoom in to see an image, unless it is a special exception such as a large process flow diagram. 
+ 
+### Image Labeling
+Figures can be concept maps, schematics, charts, and graphs. The type of figure should be identified in the caption. Label figures under an image, flush left, in italics, and with no additional spacing in the following format: “Figure <Section>.<Figure Number>: <Figure Caption>.” For example, 1.1.1 would be the first figure in section 1.1.
+
+
