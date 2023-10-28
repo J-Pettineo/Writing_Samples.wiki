@@ -1,6 +1,6 @@
 # Document Design Elements (Excerpt)
-## Lead-In Paragraphs and Statements
-Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction for the section. A section should not simply begin with a bullet-pointed list, divorced from context.
+## Lead-In Paragraphs
+Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
  
 ##  Using White Space
 Use white space as a design element. Ensuring sufficient spacing between visual elements, paragraphs, and section headings contributes to the "Scannable Content" principle. Follow the templated standards for margins or the default standards described herein.
