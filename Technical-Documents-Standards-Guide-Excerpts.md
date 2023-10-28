@@ -37,6 +37,10 @@ Visual elements help to clarify and enhance content. Common visual elements incl
 Use large, high-resolution images. The reader should not need to zoom in to see an image, unless it is a special exception such as a large process flow diagram. 
  
 ### Image Labeling
-Figures can be concept maps, schematics, charts, and graphs. The type of figure should be identified in the caption. Label figures under an image, flush left, in italics, and with no additional spacing in the following format: “Figure <Section>.<Figure Number>: <Figure Caption>.” For example, 1.1.1 would be the first figure in section 1.1.
+All images should be labeled as captions under an image: flush left, in italics, and with no additional spacing in the following format: 
+
+“Figure <Section>.<Figure Number>: <Figure Caption>.” 
+
+For example, * Figure 1.1.1: Accounts Receivable - Delinquent Account *  would be the first figure in section 1.1.
 
 
