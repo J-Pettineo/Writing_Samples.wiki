@@ -1,11 +1,19 @@
 # Document Design Elements (Excerpt)
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
 
-# Document Organization
+## Document Organization
 Documents must have a beginning, a middle, and an end:
-* **Beginning:** Introductory material and context. Contains the title page and sections such as Purpose, Scope, Background, Personnel, Definitions, Abbreviations, Table of Contents, Approvals, and Revision Log (or Version History). May also include a stipulation about whether the document can be used for internal or external purposes.
-* **Middle:** Any document-specific matter, such as diagrams, concept maps, descriptions of procedures, or code samples.
+* **Beginning:** Contains the introductory material and context, such as Purpose, Scope, Background, Personnel, Definitions, Abbreviations, Table of Contents, Approvals, and the Version History. May also include a stipulation about whether the document can be used for internal or external purposes.
+* **Middle:** Any subject- or task-specific matter, such as diagrams, concept maps, descriptions of procedures, or code samples.
 * **End:** All reference material, such as Associated Documents, References, Resources, and Plan or Document Ownership and Maintenance.
+
+## Sections 
+Technical Documents should use a multi-level list as seen below. Using underlined subsections for any level below three is also permissible if the subsection is short.
+ 
+1.
+1.1.
+1.1.1.
+1.1.1.1.
 
 ## Lead-In Paragraphs
 Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
