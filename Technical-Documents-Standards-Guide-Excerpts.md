@@ -11,8 +11,11 @@ Documents must have a beginning, a middle, and an end:
 Technical Documents should use a multi-level list as seen below. Using underlined subsections for any level below three is also permissible if the subsection is short.
  
 1.
+
 1.1.
+
 1.1.1.
+
 1.1.1.1.
 
 ## Lead-In Paragraphs
