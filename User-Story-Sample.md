@@ -16,7 +16,7 @@ Please replace the data in **Bold** below to complete your User Story. The secti
 | Story ID | 11111 |
 | Title | Time and Expense Reports |
 | Epic | Reporting | 
-| Requirement Type           | [X] New [ ] Modification| 
+| Requirement Type | [X] New [ ] Modification| 
 | Story | As a **Project Manager,** when I **click on a report link,** I want to **see all the time and expense reports associated with the Project Manager's project.** | 
 | Acceptance |I know this task is complete when: | 
 || 1. I can **see all time and expense entries.**|
