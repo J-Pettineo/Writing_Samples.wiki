@@ -9,18 +9,9 @@ Complete documents must have a beginning, a middle, and an end:
 
 ## Scannable Content
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Short sections are preferable and there should only be one main point per paragraph or subsection.
- 
-## Section Numbering  
-Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short. 
 
-## Lead-In Paragraphs
-Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
- 
-##  Using White Space
-Use white space as a design element. Ensuring sufficient spacing between visual elements, paragraphs, and section headings contributes to the "Scannable Content" principle. Follow the templated standards for margins or the default standards described herein.
- 
-## Avoiding the “Wall of Text” Issue
-A “wall of text” is a long block of text that is not broken up by any visual or organizing element such as a table or list. The Microsoft Standards Guide indicates, “Long spans of dense text are daunting and unapproachable to readers. Write short headings, short sentences, and short paragraphs that are easy to read—and more visually appealing.” 
+### Avoiding the “Wall of Text” Issue
+A “wall of text” is a long block of text that is not broken up by any visual or organizing element such as a table or list. The Microsoft Standards Guide indicates, “Long spans of dense text are daunting and unapproachable to readers. Write short headings, short sentences, and short paragraphs that are easy to read—and more visually appealing.” This will aid the approach to scannable content. 
 
 As a rule of thumb, if a piece of text runs over half of a page, it may be worthwhile to break it up using any of the following methods:
 * Adding a new paragraph
@@ -30,6 +21,15 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Creating a table
 * Using a visual element such as an infographic or diagram. 
 * Using white space to break up sections of text 
+
+## Section Numbering  
+Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short. 
+
+## Lead-In Paragraphs
+Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
+ 
+##  Using White Space
+Use white space as a design element. Ensuring sufficient spacing between visual elements, paragraphs, and section headings contributes to the "Scannable Content" principle. Follow the templated standards for margins or the default standards described herein.
 
 ## Incorporating Visual Elements 
 Visual elements will help readers retain and assimilate information. Consider using some of the common types of visual elements below to aid your documentation. 
