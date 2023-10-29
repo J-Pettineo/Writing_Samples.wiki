@@ -1,3 +1,5 @@
+&copy; 2023, Jeff Pettineo 
+
 Use this style checklist before publishing a document.
 
 [ ] Review the 6 C’s: **Clear, Concise, Consistent, Correct, Complete,** and **Concrete**.
