@@ -26,7 +26,7 @@ Sentence-Level Editing and Style
 
 [ ] Use punctuation consistently and correctly (“en-dashes” and “em-dashes,” semicolons, colons, commas, periods).
 
-[ ] Remove or replace phrases borrowed from Latin or other Romance languages (de facto, pro forma, de rigueur).
+[ ] Remove or replace phrases borrowed from Latin or other Romance languages (*de facto, *pro forma, *de rigueur).
 
 [ ] “Omit useless words” - Strunk and White (example: replace “due to the fact that” with “because”).
 
