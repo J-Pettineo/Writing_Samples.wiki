@@ -1,6 +1,6 @@
 Sentence-Level Editing and Style
 
-[ ] Review the 6 C’s: Clear, Concise, Consistent, Correct, Complete, Concrete.
+[ ] Review the 6 C’s: **Clear, Concise, Consistent, Correct, Complete,** and **Concrete**.
 
 [ ] Use transition words and phrases to orient and guide readers.
 
