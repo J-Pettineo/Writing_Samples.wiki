@@ -15,6 +15,11 @@ I know this task is complete when:
 * I can **sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date.**
 * I can **see approved and unapproved time and expense entries.**
 
+## For the Dev Team
+The Development Team will provide the following pieces of information: 
+* Title
+* ADO Number
+* Feature Type - []New or []Update 
 
 
 
