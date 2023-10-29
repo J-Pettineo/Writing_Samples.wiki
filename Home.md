@@ -16,9 +16,9 @@ See the table below for writing samples. Additional samples are available upon r
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then handed off to the Development team for development and implementation.|
 
 ## Education 
-* Ph.D., Humanities, University of Texas at Dallas 
-* M.A., Humanities, University of Chicago 
-* B.A., English, University of Texas at Austin
+* **Ph.D.**, Humanities, University of Texas at Dallas 
+* **M.A.**, Humanities, University of Chicago 
+* **B.A.**, English, University of Texas at Austin
 
 ## Certifications 
 * ITIL v4 Foundations, Axelos
