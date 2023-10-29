@@ -4,7 +4,6 @@ As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[
 
 **Additional Context** 
 
-The following will  be provided to you in the templates 
 * The **STORY ID** is the associated ADO item
 * The **TITLE** is a summary of the story
 * The **EPIC** is the larger category to which the story belongs. 
