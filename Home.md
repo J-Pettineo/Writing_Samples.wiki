@@ -1,4 +1,6 @@
-Welcome to the Writing_Samples wiki for Jeff Pettineo 
+Welcome to the Writing_Samples wiki for Jeff Pettineo.
+
+All materials are &copy
 
 
 # Introduction 
