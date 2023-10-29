@@ -8,7 +8,7 @@ The main databases and their functions are:
 * **The Sandbox Database** is the backup for Demo. Sandbox is only backed up from Demo at IT's discretion, so does not backup on a set interval like Production. You should only use the Sandbox database for training purposes. 
 
 ## How do I know which database I am using? 
-The database to which you are connected will appear in the upper left corner of the display when you log in to <>. 
+The database to which you are connected will appear in the upper left corner of the display when you log in to [REDACTED]. 
 
 ## What does it mean that the file is “used by another process”? 
 You or another user already have the file open. Please make sure you (or other users) close the file, and then try again to upload it. 
