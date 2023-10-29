@@ -8,15 +8,7 @@ Documents must have a beginning, a middle, and an end:
 * **End:** All reference material, such as Associated Documents, References, Resources, and Plan or Document Ownership and Maintenance.
 
 ## Sections 
-Technical Documents should use a multi-level list as seen below. Using underlined subsections for any level below three is also permissible if the subsection is short.
- 
-1 .
-
-1.1.
-
-1.1.1.
-
-1.1.1.1.
+Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short.
 
 ## Lead-In Paragraphs
 Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
