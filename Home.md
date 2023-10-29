@@ -5,7 +5,8 @@ I am a versatile professional with experience in technical writing, legal writin
 
 # Writing Samples 
 
-These pages serve as a sample of various technical document excerpts that I have written over the course of the last 10 years. All writing samples are also available in Word or PDF format. Please email me at [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) with any inquiries or requests. 
+See the table below for writing samples. Additional samples are available upon request. [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) 
+
 |Sample|Description|
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
