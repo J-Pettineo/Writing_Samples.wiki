@@ -1,4 +1,4 @@
-# Frequently Asked Questions Related to [SYSTEM-REDACTED] – Databases and Common Error Messages 
+# Frequently Asked Questions – Databases and Common Error Messages 
 
 ## What is the difference between the Demo, Sandbox, and Production Databases? 
 
