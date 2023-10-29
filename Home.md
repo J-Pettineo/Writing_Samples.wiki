@@ -7,7 +7,7 @@ These pages serve as a sample of various technical document excerpts that I have
 ## Links to Samples 
 | Sample | Description |
 |---|---|
-|[Standards Guide Excerpt](https:https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts)| This excerpt fdsfafsafsadfsadfsafasfd|
+|[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts)| This excerpt fdsfafsafsadfsadfsafasfd|
 ## My Background
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess nearly a decade of experience in technical writing, spanning work on analog product datasheets, software documentation, business process analysis, and working with SMEs regarding mechanical and electrical component descriptions for automobiles. In addition, I have over six years of experience in product development, where I led a team tasked with developing products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
 
