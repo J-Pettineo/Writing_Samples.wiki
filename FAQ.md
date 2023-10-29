@@ -10,7 +10,7 @@ The main databases and their functions are:
 ## How do I know which database I am using? 
 The database to which you are connected will appear in the upper left corner of the display when you log in to [REDACTED]. 
 
-## What does it mean that the file is “used by another process”? 
+## What does "File is in use by another process” mean? 
 You or another user already have the file open. Please make sure you (or other users) close the file, and then try again to upload it. 
 
 ## What does [FILE-REDACTED] not found mean?
@@ -22,4 +22,4 @@ Possibilities:
 The table associated with the database has not been updated with the correct Production ID number. In this case, please submit an IT ticket and explain that a Production ID number needs to be entered into the [REDACTED] Table. 
 
 ## I encountered an error I have never seen before. What do I do?  
-A new error may be the result of a recent release of the software. Check to see if the most recent release notes address the issue. If not, contact your supervisor for assistance. 
+A new error message may have been added as a result of a new software version. Check to see if the most recent release notes address the issue. If not, contact your supervisor for assistance. 
