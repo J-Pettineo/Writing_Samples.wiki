@@ -49,9 +49,8 @@ All images should be labeled as captions under an image: flush left, in italics,
 Example:
 *Figure 1.1.1: Accounts Receivable - Delinquent Account Process Flow Diagram* would be the first figure in section 1.1, identifying a Process Flow Diagram for a Delinquent Account Process for the Accounts Receivable Team. 
 
-
 # Document Content Considerations (Excerpt) 
-This section deals with content rather than the look and feel of the document. As such, it will consider such topics as Audience, Tone, Consistency, and writing on the Sentence-Level. 
+This section deals with content rather than the look and feel of the document. As such, it will consider such topics as Audience, Tone, Consistency, and writing on the sentence-level. 
 
 ## The 6 C's:
 Use the “6 C’s” to inform and review content: **Clear, Concise, Consistent, Complete, Correct, Concrete.**
