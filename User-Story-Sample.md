@@ -13,7 +13,7 @@ The following will  be provided to you in the templates
 * The **EPIC** is the larger category to which the story belongs. 
 * The **REQUIREMENT TYPE** helps identify what type of feature will be implemented. 
 
-Please fill out the sample below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
+Please replace the data in Bold below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
 
 | Component | Data | 
 | :---------------- | :------  | 
@@ -21,9 +21,8 @@ Please fill out the sample below to complete your User Story. The sections in "A
 | Title | Time and Expense Reports |
 | Epic | Reporting | 
 | Requirement Type | [X] New [ ] Modification| 
-| Story: | As a Project Manager, when I click on a report link, I want to see all the time and expense reports associated with the Project Manager's project. | 
-| Acceptance | |
-| I know this is complete when:|1. I can see all time and expense entries.
+| Story | As a **Project Manager,** when I **click on a report link,** I want to **see all the time and expense reports associated with the Project Manager's project.** | 
+| Acceptance | I know this is complete when: 1. I can see all time and expense entries.
 2. I can sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date. 
 3. I can see approved and unapproved time and expense entries.|
 
