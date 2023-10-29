@@ -1,8 +1,8 @@
 ## Background
-A User Story generates a request for a software feature as a one- or two-sentence description according to this pattern: 
+A User Story generates a request for a software feature as a one- or two-sentence description according to the pattern shown below. This formulation shows the *who, what, and why* related to a feature.
 
 ## User Story Structure 
-As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[Reason]***. I know this is complete when ***[Acceptance Criteria - what determines the task is complete or verified]***. This shows the *who, what, and why* of a request (but, critically, not the *how*). 
+As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[Reason]***. I know this is complete when ***[Acceptance Criteria - what determines the task is complete or verified]***.  
 
 ## Instructions
 Replace the data in **Bold** below to complete your User Story. 
