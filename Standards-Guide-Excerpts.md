@@ -1,4 +1,4 @@
-# Document Design Elements (Excerpt)
+# Document Design Elements (excerpt)
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
 
 ## Document Organization
@@ -49,23 +49,8 @@ All images should be labeled as captions under an image: flush left, in italics,
 Example:
 *Figure 1.1.1: Accounts Receivable - Delinquent Account Process Flow Diagram* would be the first figure in section 1.1, identifying a Process Flow Diagram for a Delinquent Account Process for the Accounts Receivable Team. 
 
-# Document Content Considerations (Excerpt) 
-This section deals with content rather than the look and feel of the document. As such, it will consider such topics as Audience, Tone, Consistency, and writing on the sentence-level. 
-
-## The 6 C's:
-Use the “6 C’s” to inform and review content: **Clear, Concise, Consistent, Complete, Correct, Concrete.**
-* **Clear:** Clarity is a result of employing sound style principles. 
-* **Concise:** Remove or revise filler words and expressions, redundancies, or any material that does not adhere to the purpose and scope of the document.
-* **Consistent:** Establish consistency regarding fonts, naming conventions, organization, and style.
-* **Complete:** The document should contain all necessary information to fulfill its purpose.
-* **Correct:** Review all content and style elements using proofreading and editing techniques and the One-Page Technical Document Review Checklist. (link) Verify the accuracy of information with SMEs or relevant stakeholders.
-* **Concrete:** Using clear actors (people/roles) and actions (action verbs) helps vivid prose and should be favored over abstractions (such as concepts, ideas, strategies). 
-
 ## Scannable Content
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
- 
-## Sentence Construction
-Simple (one subject, one predicate, with no subordinate clauses) sentences are best. Avoid long sentences with multiple subordinate clauses linked together. From the *Microsoft Style Guide*: “Write short, simple sentences. Punctuating a sentence with more than a few commas and end punctuation usually indicates a long sentence. Consider rewriting it or breaking it into multiple sentences.”
  
 ## Ordering Information
 One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
