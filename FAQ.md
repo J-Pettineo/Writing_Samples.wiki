@@ -1,6 +1,6 @@
 # Frequently Asked Questions – Databases and Common Error Messages 
 
-## What are the differences among the Demo, Sandbox, and Production Databases? 
+## What are the Demo, Sandbox, and Production Databases used for? 
 
 The main databases and their functions are: 
 * **The Production Database** is the live database from which forms fulfill. This is the database you will use most often. 
