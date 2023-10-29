@@ -32,6 +32,7 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Using white space to break up sections of text 
 
 ## Incorporating Visual Elements 
+Visual elements will help readers retain and assimilate information. Consider using some of the common types of visual elements below to aid your documentation. 
 
 ### Common Visual Elements 
 
