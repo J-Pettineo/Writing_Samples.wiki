@@ -9,7 +9,7 @@ This shows the *who, what, and why* of a request (but not the *how*).
 
 *Acceptance Criteria* are a set of requirements that show when the user story is complete or verified. See the pre-populated example in the “USER STORY” section below. 
 
-## Context: The STORY ID is the associated ADO item, the TITLE is a summary of the story, and the EPIC is the larger category to which the story belongs. A REQUIREMENT TYPE helps identify what type of feature will be implemented. 
+Context: The STORY ID is the associated ADO item, the TITLE is a summary of the story, and the EPIC is the larger category to which the story belongs. A REQUIREMENT TYPE helps identify what type of feature will be implemented. 
 
 These will be provided in the template. The remaining sections will be yours to complete. 
 
