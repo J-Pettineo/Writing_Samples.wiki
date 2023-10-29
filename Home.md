@@ -4,7 +4,7 @@ Welcome to the Writing_Samples wiki for Jeff Pettineo
 
 These pages serve as a sample of various technical document excerpts that I have written over the course of the last 10 years. All writing samples are also available in Word or PDF format. Please email me at [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) with any inquiries or requests. 
 
-## Links to Samples 
+# Writing Samples 
 |Sample|Description|
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
@@ -12,7 +12,7 @@ These pages serve as a sample of various technical document excerpts that I have
 |[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist included at the end of the Standards Guide.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then handed off to the Development team for development and implementation.|
 
-## Background
+# Background
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess nearly a decade of experience in technical writing, spanning work on analog product datasheets, software documentation, business process analysis, and mechanical and electrical component descriptions for the automotive industry. In addition, I have over six years of experience in product development, where I led a team tasked with developing insurance products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
 
 ## Education 
