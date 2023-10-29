@@ -9,7 +9,7 @@ As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[
 * The **EPIC** is the larger category to which the story belongs. 
 * The **REQUIREMENT TYPE** helps identify what type of feature will be implemented. 
 
-Please replace the data in Bold below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
+Please replace the data in **Bold** below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
 
 | Component | Data | 
 | :---------------- | :------  | 
