@@ -1,5 +1,4 @@
-Background 
-A User Story generates a request for a software feature as a one- or two-sentence description according to this pattern: 
+Background: A User Story generates a request for a software feature as a one- or two-sentence description according to this pattern: 
 
 As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[Reason]***. *Acceptance Criteria* are a set of requirements that show when the user story is complete or verified. This shows the *who, what, and why* of a request (but, critically, not the *how*). 
 
