@@ -15,9 +15,19 @@ The following will  be provided to you in the templates
 
 Please fill out the sample below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
 
-| Item              | In Stock | Price |
-| :---------------- | :------: | ----: |
-| Python Hat        |   True   | 23.99 |
-| SQL Hat           |   True   | 23.99 |
-| Codecademy Tee    |  False   | 19.99 |
-| Codecademy Hoodie |  False   | 42.99 |
+As a Project Manager, when I click on a report link, I want to see all the time and expense reports associated with the Project Manager's project. 
+
+I know this is complete when:  
+
+1. I can see all time and expense entries.
+2. I can sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date. 
+3. I can see approved and unapproved time and expense entries. 
+
+| Component | Data | 
+| :---------------- | :------  | 
+| Story ID | 11111 |
+| Title | Time and Expense Reports |
+| Epic | Reporting | 
+| Requirement Type | [X] New [] Modification| 
+| Codecademy Tee    |  False   | 
+| Codecademy Hoodie |  False   | 
