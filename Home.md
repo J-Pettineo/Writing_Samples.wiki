@@ -1,13 +1,11 @@
 Welcome to the Writing_Samples wiki for Jeff Pettineo 
 
 # Introduction 
-
-These pages serve as a sample of various technical document excerpts that I have written over the course of the last 10 years. All writing samples are also available in Word or PDF format. Please email me at [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) with any inquiries or requests. 
-
-# Background
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess nearly a decade of experience in technical writing, spanning work on analog product datasheets, software documentation, business process analysis, and mechanical and electrical component descriptions for the automotive industry. In addition, I have over six years of experience in product development, where I led a team tasked with developing insurance products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
 
 # Writing Samples 
+
+These pages serve as a sample of various technical document excerpts that I have written over the course of the last 10 years. All writing samples are also available in Word or PDF format. Please email me at [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com) with any inquiries or requests. 
 |Sample|Description|
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
