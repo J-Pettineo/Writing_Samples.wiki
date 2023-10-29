@@ -8,9 +8,9 @@ These pages serve as a sample of various technical document excerpts that I have
 |Sample|Description|
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
-|[FAQ Sample](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample) | This pieces was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
-|[Style Guide Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a Style Guide checklist that is included at the end of the Standards Guide.|
-|[User Story Template](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This piece was written to support of the IT department for ERP implementation.|
+|[FAQ Sample](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
+|[Style Guide Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist included at the end of the Standards Guide.|
+|[User Story Template](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then handed off to the Development team for development and implementation.|
 
 ## My Background
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess nearly a decade of experience in technical writing, spanning work on analog product datasheets, software documentation, business process analysis, and working with SMEs regarding mechanical and electrical component descriptions for automobiles. In addition, I have over six years of experience in product development, where I led a team tasked with developing products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
