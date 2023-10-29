@@ -1,3 +1,5 @@
+&copy; 2023, Jeff Pettineo 
+
 ## Background
 A User Story generates a request for a software feature as a one- or two-sentence description according to the pattern shown below. This formulation shows the *who, what, and why* related to a feature.
 
