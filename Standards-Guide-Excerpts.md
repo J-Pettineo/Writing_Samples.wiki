@@ -7,15 +7,8 @@ Complete documents must have a beginning, a middle, and an end:
 * **Middle:** Any subject- or task-specific matter, such as diagrams, concept maps, descriptions of procedures, or code samples.
 * **End:** All reference material, such as Associated Documents, References, Resources, and Plan or Document Ownership and Maintenance.
 
-## Ordering Information
-One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
- 
-Another way to order information is from most important content to least important content. This method reinforces the “Scannable Content” principle, since the reader is more likely to find relevant sections quickly.
- 
-The approach should be consistent regardless of the method chosen.
-
 ## Scannable Content
-Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
+Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Short sections are preferable and there should only be one main point per paragraph or subsection.
  
 ## Section Numbering  
 Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short. 
@@ -36,6 +29,7 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Creating a list
 * Creating a table
 * Using a visual element such as an infographic or diagram. 
+* Using white space to break up sections of text 
 
 ## Incorporating Visual Elements 
 
