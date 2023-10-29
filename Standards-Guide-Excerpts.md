@@ -1,14 +1,24 @@
 # Document Design Elements (excerpt)
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
 
-## Document Organization
-Documents must have a beginning, a middle, and an end:
+## Complete Documents
+Complete documents must have a beginning, a middle, and an end:
 * **Beginning:** Contains the introductory material and context, such as Purpose, Scope, Background, Personnel, Definitions, Abbreviations, Table of Contents, Approvals, and the Version History. May also include a stipulation about whether the document can be used for internal or external purposes.
 * **Middle:** Any subject- or task-specific matter, such as diagrams, concept maps, descriptions of procedures, or code samples.
 * **End:** All reference material, such as Associated Documents, References, Resources, and Plan or Document Ownership and Maintenance.
 
-## Sections 
-Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short.
+## Ordering Information
+One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
+ 
+Another way to order information is from most important content to least important content. This method reinforces the “Scannable Content” principle, since the reader is more likely to find relevant sections quickly.
+ 
+The approach should be consistent regardless of the method chosen.
+
+## Scannable Content
+Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
+ 
+## Section Numbering  
+Technical Documents should use a multi-level list, starting with "1." Follow with 1.1 and 1.1.1. Using underlined subsections for any additional level  is also permissible if the subsection is short. 
 
 ## Lead-In Paragraphs
 Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
@@ -49,12 +59,4 @@ All images should be labeled as captions under an image: flush left, in italics,
 Example:
 *Figure 1.1.1: Accounts Receivable - Delinquent Account Process Flow Diagram* would be the first figure in section 1.1, identifying a Process Flow Diagram for a Delinquent Account Process for the Accounts Receivable Team. 
 
-## Scannable Content
-Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
- 
-## Ordering Information
-One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
- 
-Another way to order information is from most important content to least important content. This method reinforces the “Scannable Content” principle, since the reader is more likely to find relevant sections quickly.
- 
-The approach should be consistent regardless of the method chosen.
+
