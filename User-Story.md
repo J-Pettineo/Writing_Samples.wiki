@@ -19,7 +19,7 @@ I know this task is complete when:
 The Development Team will provide the following pieces of information: 
 * Title
 * ADO Number
-* Feature Type - []New or []Update 
+* Feature Type - [ ]New or [ ]Update 
 
 
 
