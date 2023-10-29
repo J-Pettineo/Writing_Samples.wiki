@@ -10,7 +10,7 @@ These pages serve as a sample of various technical document excerpts that I have
 | Sample | Description |
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts)| This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
-|FAQ Sample| This pieces was written to help my team understand databases and troubleshoot common errors for the company's proprietary system|
+|[FAQ Sample](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample)| This pieces was written to help my team understand databases and troubleshoot common errors for the company's proprietary system|
 |Style Guide Checklist| This is a reference piece for the Style Guide|
 |User Story Template| Written in support of the IT department for ERP implementation.|
 ## My Background
