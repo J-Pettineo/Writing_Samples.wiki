@@ -23,7 +23,7 @@ Please replace the data in Bold below to complete your User Story. The sections 
 | Requirement Type | [X] New [ ] Modification| 
 | Story | As a **Project Manager,** when I **click on a report link,** I want to **see all the time and expense reports associated with the Project Manager's project.** | 
 |I know this is complete when: |
-|1. I can see all time and expense entries.
+1. I can see all time and expense entries.
 2. I can sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date. 
 3. I can see approved and unapproved time and expense entries.
 
