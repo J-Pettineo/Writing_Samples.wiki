@@ -13,10 +13,10 @@ The database to which you are connected will appear in the upper left corner of 
 ## What does it mean that the file is “used by another process”? 
 You or another user already have the file open. Please make sure you (or other users) close the file, and then try again to upload it. 
 
-## What does [REDACTED] not found mean?
+## What does [FILE-REDACTED] not found mean?
 Possibilities: 
-* The [REDACTED] you typed into the system has a typo.
-* The [REDACTED] was not loaded properly to the system. Run through the configuration process again to make sure you have not skipped any steps. 
+* The [FILE-REDACTED] you typed into the system has a typo.
+* The [FILE-REDACTED] was not loaded properly to the system. Run through the configuration process again to make sure you have not skipped any steps. 
 
 ## What does “Production ID Not Found” mean?
 The table associated with the database has not been updated with the correct Production ID number. In this case, please submit an IT ticket and explain that a Production ID number needs to be entered into the [REDACTED] Table. 
