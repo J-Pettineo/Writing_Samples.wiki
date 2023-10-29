@@ -15,11 +15,12 @@ See the table below for writing samples. Additional samples are available upon r
 |[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist included at the end of the Standards Guide.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then handed off to the Development team for development and implementation.|
 
+## Certifications 
+* ITIL v4 Foundations, Axelos
+* Technical Writing, Technical Writing HQ  
+
 ## Education 
 * **Ph.D.**, Humanities, University of Texas at Dallas 
 * **M.A.**, Humanities, University of Chicago 
 * **B.A.**, English, University of Texas at Austin
 
-## Certifications 
-* ITIL v4 Foundations, Axelos
-* Technical Writing, Technical Writing HQ  
