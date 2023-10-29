@@ -6,3 +6,12 @@ These pages serve as a sample of various technical document excerpts that I have
 
 ## My Background
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess over four years of experience in technical writing, spanning work on analog product datasheets as well as software and process documentation for Information Technology. In addition, I have over six years of experience in product development, where I led a team tasked with developing products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
+
+## Education 
+* Ph.D., University of Texas at Dallas 
+* M.A., University of Chicago 
+* B.A., University of Texas at Austin
+
+## Certifications 
+* ITIL v4 Foundations, Axelos
+* Technical Writing, Technical Writing HQ  
