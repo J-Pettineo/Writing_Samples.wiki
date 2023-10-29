@@ -65,7 +65,7 @@ Use the “6 C’s” to inform and review content: **Clear, Concise, Consistent
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
  
 ## Sentence Construction
-Simple (one subject, one predicate, with no subordinate clauses) sentences are best. Avoid long sentences with multiple subordinate clauses linked together. From the Microsoft Style Guide: “Write short, simple sentences. Punctuating a sentence with more than a few commas and end punctuation usually indicates a long sentence. Consider rewriting it or breaking it into multiple sentences.”
+Simple (one subject, one predicate, with no subordinate clauses) sentences are best. Avoid long sentences with multiple subordinate clauses linked together. From the **Microsoft Style Guide**: “Write short, simple sentences. Punctuating a sentence with more than a few commas and end punctuation usually indicates a long sentence. Consider rewriting it or breaking it into multiple sentences.”
  
 ## Ordering Information
 One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
