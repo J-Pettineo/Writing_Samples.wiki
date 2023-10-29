@@ -1,3 +1,5 @@
+&copy; 2023, Jeff Pettineo 
+
 # Frequently Asked Questions – Databases and Common Error Messages 
 
 ## What are the Demo, Sandbox, and Production Databases used for? 
