@@ -1,6 +1,6 @@
 Welcome to the Writing_Samples wiki for Jeff Pettineo.
 
-All materials are &copy
+All materials are copyright 2023, Jeff Pettineo
 
 
 # Introduction 
