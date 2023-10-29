@@ -10,9 +10,9 @@ Story Sample:
 As a **Project Manager,** when I **click on a report link,** I want to **see all the time and expense reports associated with the Project Manager's project.**
 
 I know this task is complete when: 
-***I can **see all time and expense entries.
-***I can **sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date.
-***I can **see approved and unapproved time and expense entries.
+* I can **see all time and expense entries.**
+* I can **sort by Time and Expense, the PM name, Date of Project, Project Title, Begin Date, and End Date.**
+* I can **see approved and unapproved time and expense entries.**
 
 
 
