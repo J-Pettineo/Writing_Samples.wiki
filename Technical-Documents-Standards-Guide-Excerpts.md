@@ -51,4 +51,17 @@ Example:
 
 
 # Document Content Considerations (Excerpt) 
-This section deals with content rather than the look and design elements of the document.  As such, it will consider such topics as Audience, Tone, Consistency, and writing on the Sentence-Level. 
+This section deals with content rather than the look and feel of the document. As such, it will consider such topics as Audience, Tone, Consistency, and writing on the Sentence-Level. 
+
+8.4            Scannable Content
+Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Shorter sections are preferable and there should only be one main point per paragraph or subsection.
+ 
+8.5            Sentence Construction
+Simple (one subject, one predicate, with no subordinate clauses) sentences are best. Avoid long sentences with multiple subordinate clauses linked together. From the MSSG: “Write short, simple sentences. Punctuating a sentence with more than a few commas and end punctuation usually indicates a long sentence. Consider rewriting it or breaking it into multiple sentences.”[[3]](https://mail.google.com/mail/u/0/#m_6076238675144812052__ftn3) 
+ 
+8.6            Ordering Information
+One way to order information is from general to specific. This method works well for an audience that is not comprised of specialists.
+ 
+Another way to order information is from most important content to least important content. This method reinforces the “Scannable Content” principle, since the reader is more likely to find relevant sections quickly.
+ 
+The approach should be consistent regardless of the method chosen.
