@@ -8,8 +8,8 @@ These pages serve as a sample of various technical document excerpts that I have
 |Sample|Description|
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a short excerpt from a larger corporate style guide I created for my current company. I included excerpts related to creating content and crafting clear prose.|
-|[FAQ Sample](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
-|[Style Guide Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist included at the end of the Standards Guide.|
+|[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
+|[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist included at the end of the Standards Guide.|
 |[User Story Template](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then handed off to the Development team for development and implementation.|
 
 ## My Background
