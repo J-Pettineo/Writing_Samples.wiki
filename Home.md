@@ -1,12 +1,12 @@
 Welcome to the Writing_Samples wiki for Jeff Pettineo 
-[pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com)
+
 
 # Introduction 
 I am a versatile professional with experience in technical writing, legal writing, insurance, process improvement, project management, leadership, and education. I possess nearly a decade of experience in technical writing, spanning work on analog product datasheets, software documentation, business process analysis, and mechanical and electrical component descriptions for the automotive industry. In addition, I have over six years of experience in product development, where I led a team tasked with developing insurance products for the automotive industry, which combined elements of legal writing, technical writing, and project management. I pride myself on the ability to learn new processes, concepts, and systems quickly, while leveraging my diverse experience to make a significant impact on team success. 
 
 # Writing Samples 
 
-See the table below for writing samples. Additional samples are available upon request.  
+See the table below for writing samples. Additional samples are available upon request. Please feel free to send me a message with any inquiries: [pettineo.jeff@gmail.com](mailto:pettineo.jeff@gmaill.com).
 
 |Sample|Description|
 |---|---|
