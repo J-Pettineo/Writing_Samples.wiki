@@ -1,4 +1,4 @@
-Sentence-Level Editing and Style
+Use this style checklist before publishing a document.
 
 [ ] Review the 6 C’s: **Clear, Concise, Consistent, Correct, Complete,** and **Concrete**.
 
