@@ -3,15 +3,16 @@
 ## Background 
 A User Story generates a request for a software feature as a one- or two-sentence description according to this pattern: 
 
-As a *[Role]*, when I *[Trigger]*, I want to *[Goal]*, so I can *[Reason]*. 
+As a *[Role]*, when I *[Trigger]*, I want to *[Goal]*, so I can *[Reason]*. *Acceptance Criteria* are a set of requirements that show when the user story is complete or verified. This shows the *who, what, and why* of a request (but, critically, not the *how*). 
 
-This shows the *who, what, and why* of a request (but not the *how*). 
+**Additional Context:** 
+The following will  be provided to you in the templates 
+* The **STORY ID** is the associated ADO item
+* The **TITLE** is a summary of the story
+* The **EPIC** is the larger category to which the story belongs. 
+* The **REQUIREMENT TYPE** helps identify what type of feature will be implemented. 
 
-*Acceptance Criteria* are a set of requirements that show when the user story is complete or verified. See the pre-populated example in the “USER STORY” section below. 
-
-Context: The STORY ID is the associated ADO item, the TITLE is a summary of the story, and the EPIC is the larger category to which the story belongs. A REQUIREMENT TYPE helps identify what type of feature will be implemented. 
-
-These will be provided in the template. The remaining sections will be yours to complete. 
+Please fill out the sample below to complete your User Story. The sections in "Additional Context" above will be pre-populated for you. 
 
 | Item              | In Stock | Price |
 | :---------------- | :------: | ----: |
