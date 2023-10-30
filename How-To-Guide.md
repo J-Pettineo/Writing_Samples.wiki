@@ -1,5 +1,5 @@
 # Purpose 
-This document outlines the procedure and best practices for the creation of an internal announcement that supports a product release. The announcement is an email that serves as the first official notice to company employees of a new product.
+This document outlines the procedure and best practices for the creation of an internal announcement that supports a product release. The announcement will be an email that serves as the first official corporate-wide notice of a new product.
 
 # Scope 
 Internal announcements are useful to departments that interact with customers. As such, internal announcements most directly affect the following teams:
