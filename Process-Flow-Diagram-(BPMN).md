@@ -1,4 +1,8 @@
+&copy; 2023, Jeff Pettineo 
+
 # Form Configuration and Release Process 
+
+**NOTE:** Any material in brackets has been redacted and is identified accordingly. 
 
 The following process flow diagram traces the steps for form configuration and release using the [REDACTED] system. 
 
