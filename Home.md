@@ -14,7 +14,7 @@ I am a versatile professional with experience in technical writing, legal writin
 |[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist I wrote for the Standards Guide.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then given to the Development team.|
 |[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
-|[How To Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/How-To-Guide)|This is a "How To" Guide I wrote to help my team write targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams in an a succinct manner.|
+|[How To Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/How-To-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
 
 ## Certifications 
 * ITIL v4 Foundations
