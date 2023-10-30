@@ -22,14 +22,14 @@ It is considered a best practice to focus on information that can be used by Cla
 
 # Sample Outline 
 ## 1st paragraph or section: 
-What type of product is this - private label or off-the-shelf? If it is a private label, who is the client? 
+What type of product is this - [REDACTED]. If [REDACTED], who is the client? 
 * What is the sales environment? ([REDACTED])? 
 * When is the product slated to go live?
 * What types of programs are going to be released? Is it part of a larger suite of products? 
 
 ## 2nd paragraph or section:
 * What makes this program special? 
-* How did it differ from what came before it?
+* How did it differ from similar predecessors?
 * How does it stand out from the competition? 
 * Are there any special exceptions or notes that need to be added? Think from a cross-functional point of view. Think of anything that might:
     - Disrupt the timing of a release
