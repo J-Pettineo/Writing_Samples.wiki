@@ -11,8 +11,8 @@ I am a versatile professional with experience in technical writing, legal writin
 |---|---|
 |[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Corporate-Standards-Guide-Excerpt) | This is a short excerpt from a larger corporate style guide I created for my current company that includes topics related to organizing content.|
 |[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
-|[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist) | This is a style checklist I wrote for the Standards Guide.|
-|[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story)| This template was used to help the business teams write short feature descriptions that were then given to the Development team.|
+|[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist) | This is a style checklist I wrote for the Standards Guide at my current company.|
+|[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story)| This template was used to help the business teams write short feature descriptions that were then given to the Development team at my current company.|
 |[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
 |[How To Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
 
