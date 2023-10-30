@@ -1,6 +1,5 @@
 &copy; 2023, Jeff Pettineo 
 
-<a name="">ddfsfsdds</a>
 # Form Configuration and Release Process 
 
 **NOTE:** Any material in brackets has been redacted and is identified accordingly. 
