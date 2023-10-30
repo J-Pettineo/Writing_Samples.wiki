@@ -7,7 +7,7 @@ The following process flow diagram traces the steps for form configuration and r
 
 ## Form Configuration and Release Process Description 
 
-***Process Start***
+***Process Start.***
 
 ### Product Development  
 1. *Start.*
