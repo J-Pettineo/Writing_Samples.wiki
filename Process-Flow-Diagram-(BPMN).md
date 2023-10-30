@@ -9,22 +9,23 @@ The following process flow diagram traces the steps for form configuration and r
 
 *Start*
 ### Product Development  
-1. Wait for Underwriting to complete rate development. 
-2. Rates complete?
-* If yes, proceed to Store form in Product Folder. 
+1. *Start.*
+2. Wait for Underwriting to complete rate development. 
+3. Rates complete?
+* If yes, proceed to *Store form in Product Folder.* 
 * If no, wait for rate process development to be completed. 
-3. Store form in Product Folder. 
-4. Map form. 
-5. Load form. 
-6. Additional form? 
-* If yes, go to Load form. 
-* If no, continue to Generate number range 
-7. Generate number range. 
-8. Notify Compliance. 
-9. Wait for Compliance response. 
-10. Receive notification from Compliance. 
-11. Release form. 
-12. End. 
+4. Store form in Product Folder. 
+5. Map form. 
+6. Load form. 
+7. Additional form? 
+* If yes, go to *Load form.* 
+* If no, continue to *Generate number range.* 
+8. Generate number range. 
+9. Notify Compliance. 
+10. Wait for Compliance response. 
+11. Receive notification from Compliance. 
+12. Release form. 
+13. *End.* 
 
 
 
