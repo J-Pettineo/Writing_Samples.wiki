@@ -16,8 +16,8 @@ I am a versatile professional with experience in technical writing, legal writin
 |[Process Diagram](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Flow-Diagram-(BPMN))|This is a process diagram in Business Process Model and Notation (BPMN) style that I created as a Product Development Manager. It outlines steps involved in mapping and loading a form for a proprietary system.
 
 ## Certifications 
-* ITIL v4 Foundations, Axelos
-* Technical Writing, Technical Writing HQ  
+* ITIL v4 Foundations
+* Technical Writing
 
 ## Education 
 * **Ph.D.**, Humanities, University of Texas at Dallas 
