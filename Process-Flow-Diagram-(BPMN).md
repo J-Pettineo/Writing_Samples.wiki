@@ -13,7 +13,7 @@ The following process flow diagram traces the steps for form configuration and r
 
 ***Process Start.***
 
-PRODUCT DEVELOPMENT 
+**PRODUCT DEVELOPMENT** 
 1. Start.
 2. Wait for Underwriting to complete rate development. 
 3. Rates complete?
@@ -30,17 +30,16 @@ PRODUCT DEVELOPMENT
 10. Wait for Compliance response. 
 11. Receive notification from Compliance. 
 12. Release form. 
-13. **End.** 
+13. End.
 
-COMPLIANCE
+**COMPLIANCE**
 1. Start.
 2. Receive request from Product Development. 
 3. Configure form.
 4. Notify Product Development. 
 5. **End.**
 
-[SYSTEM] 
-
+**[SYSTEM]** 
 **Inputs:**
 * Form File 
 * [REDACTED] Data 
