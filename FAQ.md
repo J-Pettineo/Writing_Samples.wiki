@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions – Databases and Common Error Messages 
 
-## What are the Demo, Sandbox, and Production Databases used for? 
+## What are the functions of the Demo, Sandbox, and Production Databases? 
 
 The main databases and their functions are: 
 * **The Production Database** is the live database from which forms fulfill. This is the database you will use most often. 
