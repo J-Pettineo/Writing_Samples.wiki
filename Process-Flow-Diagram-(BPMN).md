@@ -17,7 +17,7 @@ The following process flow diagram traces the steps for form configuration and r
 * If no, wait for rate process development to be completed. 
 4. Store form in Product Folder. 
 5. Map form. 
-6. Load form. 
+6. Load form (subprocess). 
 7. Additional form? 
 * If yes, go to *Load form.* 
 * If no, continue to *Generate number range.* 
@@ -31,7 +31,7 @@ The following process flow diagram traces the steps for form configuration and r
 ### Compliance 
 1. Start.
 2. Receive request from Product Development. 
-3. Configure form (subprocess).
+3. Configure form.
 4. Notify Product Development. 
 5. **End.**
 
