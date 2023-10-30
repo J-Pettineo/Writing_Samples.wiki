@@ -13,7 +13,7 @@ I am a versatile professional with experience in technical writing, legal writin
 |[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ-Sample) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
 |[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Technical-Documents-Standards-Guide-Excerpts) | This is a style checklist I wrote for the Standards Guide.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story-Template)| This template was used to help the business teams write short feature descriptions that were then given to the Development team.|
-|[Process Diagram](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Flow-Diagram-(BPMN))|This is a process diagram in Business Process Model and Notation (BPMN) style that I created as a Product Development Manager. It outlines steps involved in mapping and loading a form for a proprietary system.|
+|[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
 |[How To Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/How-To-Guide)|This is a "How To" Guide I wrote to help my team write targeted for writing targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams in an a succinct manner.|
 
 ## Certifications 
