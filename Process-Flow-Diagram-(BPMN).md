@@ -4,4 +4,4 @@ The following process flow diagram traces the steps for form configuration and r
 
 [Form Configuration and Testing](file:C:/Desktop/Form-Testing-PDF.pdf)
 
-![](Form-Testing-PDF.pdf)
+![](form-testing.png)
