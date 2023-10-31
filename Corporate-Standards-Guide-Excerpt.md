@@ -1,6 +1,6 @@
 &copy; 2023, Jeff Pettineo
 
-*NOTE*: These are sample sections from a longer guide. 
+**NOTE**: These are sample sections from a longer guide. 
 
 # Document Design Elements (excerpt)
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
