@@ -20,8 +20,8 @@ Possibilities:
 * The [FILE-REDACTED] you typed into the system has a typo.
 * The [FILE-REDACTED] was not loaded properly to the system. Run through the configuration process again to make sure you have not skipped any steps. 
 
-## What does “Production ID Not Found” mean?
-The table associated with the database has not been updated with the correct Production ID number. In this case, please submit an IT ticket and explain that a Production ID number needs to be entered into the [REDACTED] Table. 
+## What does “[REDACTED] Not Found” mean?
+The table associated with the database has not been updated with the correct [REDACTED] number. Please submit an IT ticket and explain that a [REDACTED] needs to be entered into the [REDACTED] Table. 
 
 ## I encountered an error I have never seen before. What do I do?  
 A new error message may have been added as a result of a new software version. Check to see if the most recent release notes address the issue. If not, contact your supervisor for assistance. 
