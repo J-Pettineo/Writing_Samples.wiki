@@ -6,7 +6,7 @@
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
 
 ## Complete Documents
-Complete documents have a beginning, a middle, and an end. The following sections are recommended for technical documentation. 
+Complete documents have a beginning, a middle, and an end. The following sections are recommended for technical documentation. Consider amending the Universal Technical Documents Template to suit your preferences.  
 
 These sections should appear at the beginning of every document:
 * Table of Contents
