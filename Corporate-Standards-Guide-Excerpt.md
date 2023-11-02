@@ -6,19 +6,27 @@
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
 
 ## Complete Documents
-Complete documents have a beginning, a middle, and an end:
-* **Beginning:** Contains the introductory material and context, such as:
-    * Purpose
-    * Scope
-    * Background
-    * Personnel
-    * Definitions
-    * Abbreviations
-    * Table of Contents
-    * Approvals
-    * Version History. 
-* **Middle:** Any subject- or task-specific matter, such as diagrams, concept maps, descriptions, procedures, or code samples.
-* **End:** All reference material, such as Associated Documents, References, Resources, Document Ownership and Maintenance, and Document Security. 
+Complete documents have a beginning, a middle, and an end. The following sections are recommended for technical documentation. 
+
+These sections should appear at the beginning of every document:
+* Table of Contents
+* Approvals
+* Version History. 
+
+The following sections are suggested for all documents but you may amend as needed. For example, some shorter documents may not need a Definitions or Abbreviations section. 
+* Purpose
+* Scope
+* Background
+* Personnel
+* Definitions
+* Abbreviations
+
+Finally, reference material should appear at the end of the document. Consider using the following sections: 
+* Associated Documents
+* References
+* Additional Resources 
+* Document Ownership and Maintenance
+* Document Security. 
 
 ## Scannable Content
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Short sections are preferable and there should only be one main point per paragraph or subsection.
