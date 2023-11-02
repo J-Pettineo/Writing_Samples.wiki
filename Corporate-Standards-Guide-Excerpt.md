@@ -7,7 +7,16 @@ This section outlines ways to organize document components, and considers topics
 
 ## Complete Documents
 Complete documents have a beginning, a middle, and an end:
-* **Beginning:** Contains the introductory material and context, such as Purpose, Scope, Background, Personnel, Definitions, Abbreviations, Table of Contents, Approvals, and the Version History. 
+* **Beginning:** Contains the introductory material and context, such as:
+    * Purpose
+    * Scope
+    * Background
+    * Personnel
+    * Definitions
+    * Abbreviations
+    * Table of Contents
+    * Approvals
+    * Version History. 
 * **Middle:** Any subject- or task-specific matter, such as diagrams, concept maps, descriptions, procedures, or code samples.
 * **End:** All reference material, such as Associated Documents, References, Resources, Document Ownership and Maintenance, and Document Security. 
 
