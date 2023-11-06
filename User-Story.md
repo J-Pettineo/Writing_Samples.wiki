@@ -11,7 +11,7 @@ As a ***[Role]***, when I ***[Trigger]***, I want to ***[Goal]***, so I can ***[
 
 Replace the data in **Bold** below to complete your User Story. 
 
-## Story Sample
+## Sample Story
  
 As a **Project Manager,** when I **click on a report link,** I want to **see all the time and expense reports associated with the Project Manager's project.**
 
