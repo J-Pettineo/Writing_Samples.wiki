@@ -16,11 +16,11 @@ I am a versatile professional with experience in technical writing, legal writin
 |[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
 |["How To" Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
 
-## Certifications 
+# Certifications 
 * ITIL v4 Foundations
 * Technical Writing
 
-## Education 
+# Education 
 * **Ph.D.**, Humanities, University of Texas at Dallas 
 * **M.A.**, Humanities, University of Chicago 
 * **B.A.**, English, University of Texas at Austin
