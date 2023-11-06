@@ -17,9 +17,9 @@ The following process flow diagram traces the steps for form configuration and r
 1. Start.
 2. Wait for Underwriting to complete rate development. 
 3. Rates complete?
-    * If yes, proceed to *Store form in Product Folder.* 
+    * If yes, proceed to [Store form in Product Folder](#store).* 
     * If no, wait for rate process development to be completed. 
-4. Store form in Product Folder. 
+4. <a name="store">Store form in Product Folder</a>. 
 5. Map form. 
 6. <a name="loadform">Load form (subprocess)</a>. 
 7. Additional form? 
