@@ -23,7 +23,7 @@ The following process flow diagram traces the steps for form configuration and r
 5. Map form. 
 6. <a name="loadform">Load form (subprocess)</a>. 
 7. Additional form? 
-    * If yes, go to [Load form]("loadform") 
+    * If yes, go to [Load form](#loadform) 
     * If no, continue to *Generate number range.* 
 8. Generate number range. 
 9. Notify Compliance. 
