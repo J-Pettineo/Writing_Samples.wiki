@@ -1,4 +1,5 @@
 &copy; 2023, Jeff Pettineo
+
 *How to Write an Internal Announcement for a Product Release*
 
 # Purpose 
