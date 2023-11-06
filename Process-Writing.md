@@ -21,7 +21,7 @@ The following process flow diagram traces the steps for form configuration and r
     * If no, wait for rate process development to be completed. 
 4. Store form in Product Folder. 
 5. Map form. 
-6. <a href=loadform">Load form (subprocess)<a>. 
+6. <a href="loadform">Load form (subprocess)<a>. 
 7. Additional form? 
     * If yes, go to [Load form]("loadform") 
     * If no, continue to *Generate number range.* 
