@@ -1,6 +1,6 @@
 &copy; 2023, Jeff Pettineo
 
-# *How to Write an Internal Announcement for a Product Release*
+**NOTE:** This is an excerpt from a document entitled *How to Write an Internal Announcement for a Product Release*.
 
 # Purpose 
 This document outlines the procedure and best practices for the creation of an internal announcement that supports a product release. The announcement will be an email that serves as the first official corporate-wide notice of a new product.
