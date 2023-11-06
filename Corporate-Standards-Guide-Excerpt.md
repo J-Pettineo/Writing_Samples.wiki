@@ -31,7 +31,7 @@ Finally, reference material should appear at the end of the document. Consider u
 ## Scannable Content
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Short sections are preferable and there should only be one main point per paragraph or subsection. In addition, consider using bullet points and subsections to help guide readers. See the ["Avoiding the Wall of Text Issue"](#walloftext) subsection below.  
 
-### <a name = "walloftext">Avoiding the “Wall of Text” Issue</a>
+### <a name="walloftext">Avoiding the “Wall of Text” Issue</a>
 A “wall of text” is a long block of text that is not broken up by any visual or organizing element such as a table or list. The Microsoft Standards Guide indicates, “Long spans of dense text are daunting and unapproachable to readers. Write short headings, short sentences, and short paragraphs that are easy to read—and more visually appealing.” This will aid the approach to scannable content. 
 
 As a rule of thumb, if a piece of text runs over half of a page, it may be worthwhile to break it up using any of the following methods:
