@@ -1,6 +1,6 @@
 &copy; 2023, Jeff Pettineo
 
-**NOTE**: These are sample sections from a longer guide. 
+**NOTE**: These are excerpts from a longer style guide that covers a range of tech writing topics such as document organization, creating common document types, audience and purpose, document organization, document design and formatting, matters of style, grammar, punctuation and symbols, structured writing, document review and publication, and corporate-specific style conventions. 
 
 # Document Design Elements (excerpt)
 This section outlines ways to organize document components, and considers topics such as organization, structure, visual elements, formatting, labeling, and linking.   
