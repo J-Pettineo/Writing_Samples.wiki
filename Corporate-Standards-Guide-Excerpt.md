@@ -43,14 +43,13 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Using a visual element such as an infographic or diagram. 
 * Using white space to break up sections of text 
 
-## Lead-In Paragraphs
-Each section should be introduced with a lead-in sentence or paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
+## Introductory Paragraphs
+Each section should be introduced with an introductory paragraph that establishes context and provides direction. A section should not simply begin with a bullet-pointed list or image, divorced from context. If the paragraph is only one sentence, but it provides valuable context, use it. 
 
 ## Incorporating Visual Elements 
 Visual elements will help readers retain and assimilate information. Consider using some of the common types of visual elements below to aid your documentation. 
 
 ### Common Visual Elements 
-
 Visual elements help to clarify and enhance content. Common visual elements include:
 * Charts
 * Code Samples
