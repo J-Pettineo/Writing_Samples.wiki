@@ -9,13 +9,13 @@ I am a versatile professional with experience in technical writing, legal writin
 # Writing Samples 
 |<br>**Sample** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|**Description** &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;|
 |:---|:---| 
-|[Standards Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/Corporate-Standards-Guide-Excerpt) | This is a short excerpt from a larger corporate style guide.|
+|[Standards Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/Corporate-Standards-Guide-Excerpt) | This is a short excerpt from a larger corporate style guide I created for my current company.|
 |[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ) | This FAQ was written to help my team understand databases and troubleshoot common errors for my former company's proprietary system.|
-|[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist) | This is a style checklist I wrote for the Standards Guide at my current company.|
+|[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist) | This is a style checklist I wrote as part of the Standards Guide at my current company.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story)| I created this template to help the business teams write feature descriptions that were then given to the Development team at my current company.|
 |[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This piece outlines steps involved in mapping and loading a form for a proprietary system. The process flow diagram uses Business Process Model and Notation (BPMN).|
 |["How To" Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
-|[User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Guide-Excerpt)|This excerpt explains how to complete an assigned task and introduces common nomenclature related to project management software my team used.|
+|[User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Guide-Excerpt)|This excerpt explains the nomenclature related to the project management software my team used, as well as how to mark an assigned task complete.|
 
 # Certifications 
 * ITIL v4 Foundations
