@@ -1,3 +1,1 @@
-Please see this link for a datasheet I edited and formatted in XML using XMetal Author Essential. 
-
-[Datasheet for an analog part ](https://www.ti.com/lit/ds/symlink/lmt88.pdf?ts=1699394091262)
+Please see this [link](https://www.ti.com/lit/ds/symlink/lmt88.pdf?ts=1699394091262) for a datasheet representing an analog part designed at Texas Instruments. I edited and formatted in XML using XMetal Author Essential to ensure it was complete and met all internal and JEDEC standards. I used XMetal Author essential to edit the XML content and Visio to edit the diagrams. 
