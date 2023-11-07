@@ -15,6 +15,7 @@ I am a versatile professional with experience in technical writing, legal writin
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story)| I created this template to help the business teams write feature descriptions that were then given to the Development team at my current company.|
 |[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
 |["How To" Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
+|[User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|This is an excerpt from a longer user guide for a project management system. The excerpt explains how to complete an assigned task and introduced common nomenclature related to the software..|
 
 # Certifications 
 * ITIL v4 Foundations
