@@ -9,15 +9,12 @@ As a Product Development specialist or manager, you will be concerned with two l
 # Description
 
 1. Project Level
-
 The Product Development Head will add a new project to Liquid Planner and name it according to the product type. In the example above, you can see the product will be related to providing coverage for ridesharing services such as Uber. 
 
 2. Task Level 
-
 The task level is assigned to department specialists. In the example above, we can see that the first five tasks of the project are assigned to Jeffrey.  
 
 3. Task Owner
-
 To complete a task, left-click on the task in the drop-down menu. You will see a checkbox to the left of the task. For example, the first task is related to acquiring a logo image in the event of a branding change. 
 
 ![taskLP](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/53b82e36-ea4d-4d18-a115-aa5ad12c230d)
