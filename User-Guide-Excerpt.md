@@ -1,6 +1,7 @@
 NOTE: Some material is either blurred or marked [REDACTED] in the description for privacy reasons. 
 
 As a Product Development specialist or manager, you will be concerned with two levels of the project hierarchy for Liquid Planner – (1) the Project Level and (2) the Task Level. In addition, each task will be assigned a Task Owner, as seen in the right-hand column below (3). 
+
 ![LP image](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/0ae23f67-2f59-4d3d-868b-0b6e9d606e1b)
  
 # Description
