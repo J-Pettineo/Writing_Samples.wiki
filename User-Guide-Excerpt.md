@@ -20,7 +20,7 @@ The task level is assigned to department specialists. In the example above, we c
 
 To complete a task, left-click on the task in the drop-down menu. You will see a checkbox to the left of the task. For example, the first task is related to acquiring a logo image in the event of a branding change. 
 
-![taskLP](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/53b82e36-ea4d-4d18-a115-aa5ad12c230d)
+![checkbox](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/185b2a98-752b-4701-bd07-d55f61755792)
 
 The dependencies assigned to each task will determine the next available tasks for team members. 
 
