@@ -9,13 +9,13 @@ I am a versatile professional with experience in technical writing, legal writin
 # Writing Samples 
 |Sample|Description|
 |---|---|
-|[Standards Guide Excerpt](https://github.com/J-Pettineo/Writing_Samples/wiki/Corporate-Standards-Guide-Excerpt) | This is a short excerpt from a larger corporate style guide I created for my current company that includes topics related to organizing content.|
-|[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ) | This FAQ was written to help my team understand databases and troubleshoot common errors for the company's proprietary system.|
+|[Standards Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/Corporate-Standards-Guide-Excerpt) | This is a short excerpt from a larger corporate style guide.|
+|[FAQ](https://github.com/J-Pettineo/Writing_Samples/wiki/FAQ) | This FAQ was written to help my team understand databases and troubleshoot common errors for my former company's proprietary system.|
 |[Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist) | This is a style checklist I wrote for the Standards Guide at my current company.|
 |[User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story)| I created this template to help the business teams write feature descriptions that were then given to the Development team at my current company.|
-|[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This is process writing piece that accompanies a business process flow diagram in Business Process Model and Notation (BPMN). It outlines steps involved in mapping and loading a form for a proprietary system.|
+|[Process Writing](https://github.com/J-Pettineo/Writing_Samples/wiki/Process-Writing)|This piece outlines steps involved in mapping and loading a form for a proprietary system. The process flow diagram uses Business Process Model and Notation (BPMN).|
 |["How To" Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|I wrote this guide to help my team create targeted internal announcements in support of product releases. This guide helped us convey essential information to cross-functional teams.|
-|[User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/%22How-To%22-Guide)|This is an excerpt from a longer user guide for a project management system. The excerpt explains how to complete an assigned task and introduced common nomenclature related to the software..|
+|[User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Guide-Excerpt)|This excerpt explains how to complete an assigned task and introduces common nomenclature related to project management software my team used.|
 
 # Certifications 
 * ITIL v4 Foundations
