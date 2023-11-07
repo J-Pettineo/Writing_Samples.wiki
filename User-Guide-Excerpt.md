@@ -26,6 +26,6 @@ To complete a task, left-click on the task in the drop-down menu. You will see a
 
 ![checkbox](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/185b2a98-752b-4701-bd07-d55f61755792)
 
-*NOTE*: The dependencies assigned to each task will determine the next available tasks for team members. 
+**NOTE**: The dependencies assigned to each task will determine the next available tasks for team members. 
 
 
