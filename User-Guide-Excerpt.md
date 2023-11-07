@@ -1,18 +1,20 @@
 NOTE: Some material is either blurred or marked [REDACTED] in the description for privacy reasons. 
 
-# Introduction - Liquid Planner Hierarchy and Tasks 
+# Introduction - Liquid Planner Hierarchy and Tasks
+ 
 As a Product Development specialist or manager, you will be concerned with two levels of the project hierarchy for Liquid Planner – (1) the Project Level and (2) the Task Level. In addition, each task will be assigned a Task Owner, as seen in the right-hand column below (3). 
 
 ![LP image](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/0ae23f67-2f59-4d3d-868b-0b6e9d606e1b)
  
 # Description
+
 1. Project Level
 The Product Development Head will add a new project to Liquid Planner and name it according to the product type. In the example above, you can see the product will be related to providing coverage for ridesharing services such as Uber. 
 
-2.Task Level 
+2. Task Level 
 The task level is assigned to department specialists. In the example above, we can see that the first five tasks of the project are assigned to Jeffrey.  
 
-3.Task Owner
+3. Task Owner
 To complete a task, left-click on the task in the drop-down menu. You will see a checkbox to the left of the task. For example, the first task is related to acquiring a logo image in the event of a branding change. 
 
 ![taskLP](https://github.com/J-Pettineo/Writing_Samples/assets/7788634/53b82e36-ea4d-4d18-a115-aa5ad12c230d)
