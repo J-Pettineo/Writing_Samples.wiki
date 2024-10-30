@@ -11,7 +11,7 @@ Complete documents have a beginning, a middle, and an end. The following section
 These sections should appear at the beginning of every document:
 * Table of Contents
 * Approvals
-* Version History. 
+* Version History
 
 The following sections are suggested for all documents but you may amend as needed. For example, some shorter documents may not need a Definitions or Abbreviations section. 
 * Purpose
@@ -26,7 +26,7 @@ Finally, reference material should appear at the end of the document. Consider u
 * References
 * Additional Resources 
 * Document Ownership and Maintenance
-* Document Security. 
+* Document Security 
 
 ## Scannable Content
 Unlike other types of communication, technical documentation is not always read from beginning to end. Readers should be able to scan a document to find relevant information. As a result, technical documentation must be well organized, clearly labeled, and aided by visual elements. Short sections are preferable and there should only be one main point per paragraph or subsection. In addition, consider using bullet points and subsections to help guide readers. See the [Avoiding the Wall of Text Issue](#walloftext) subsection below.  
@@ -40,7 +40,7 @@ As a rule of thumb, if a piece of text runs over half of a page, it may be worth
 * Adding a new section or subsection
 * Creating a list
 * Creating a table
-* Using a visual element such as an infographic or diagram. 
+* Using a visual element such as an infographic or diagram
 * Using white space to break up sections of text 
 
 ## Introductory Paragraphs
