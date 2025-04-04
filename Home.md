@@ -15,6 +15,7 @@ I am a versatile professional with experience in technical writing, legal writin
 * [Style Checklist](https://github.com/J-Pettineo/Writing_Samples/wiki/Style-Checklist): This is a style checklist I wrote as part of the Standards Guide at my current company.
 * [User Guide](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Guide-Excerpt): This excerpt explains the nomenclature related to the project management software my team used.
 * [User Story](https://github.com/J-Pettineo/Writing_Samples/wiki/User-Story): I created this template to help the business teams write feature descriptions that were then given to the Development team at my current company.
+* **NOTE**: Insurance Product samples are available upon request. 
 
 
 
