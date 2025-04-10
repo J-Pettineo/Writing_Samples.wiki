@@ -1,6 +1,6 @@
 Welcome to the Writing_Samples wiki for Jeff Pettineo.
 
-All writing samples are &copy; 2023, Jeff Pettineo
+All writing samples are &copy; 2025, Jeff Pettineo
 
 
 # Introduction 
