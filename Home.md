@@ -20,8 +20,8 @@ I am a versatile professional with experience in technical writing, legal writin
 
 
 # Certifications 
-* ITIL v4 Foundations
-* Technical Writing
+* ITIL v4 Foundations (via Peoplecert) 
+* Technical Writing (via Technical Writer HQ)
 
 # Education 
 * **Ph.D.**, Humanities, University of Texas at Dallas 
